@@ -4,4 +4,5 @@ It uses conditional statements and loops to manage student and staff vehicle par
 and calculate total and average parking time.
 
 Course: Programming Fundamentals
+
 Project: Midterm 
